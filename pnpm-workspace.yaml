@@ -1,0 +1,7 @@
+packages:
+  - "packages/shared"
+  - "extensions/proton-mail"
+  - "extensions/proton-pass"
+  - "extensions/proton-calendar"
+  - "extensions/proton-meet"
+  - "extensions/proton-drive"

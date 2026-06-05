@@ -1,0 +1,4 @@
+[
+  { "id": "vault-1", "name": "Personal", "shareId": "share-1" },
+  { "id": "vault-2", "name": "Work", "shareId": "share-2" }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "proton-raycast",
+  "private": true,
+  "description": "Raycast extensions for Proton Mail, Pass, Calendar, Meet, and Drive",
+  "license": "MIT",
+  "scripts": {
+    "lint": "pnpm -r lint",
+    "build": "pnpm -r build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check-bridge": "tsx scripts/check-bridge.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=22.14.0",
+    "pnpm": ">=9.0.0"
+  }
+}

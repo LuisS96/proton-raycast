@@ -1,0 +1,48 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "proton-meet",
+  "title": "Proton Meet",
+  "description": "Join and launch Proton Meet rooms (Phase 3)",
+  "icon": "extension-icon.png",
+  "author": "luisserrano",
+  "license": "MIT",
+  "categories": ["Productivity", "Communication"],
+  "preferences": [
+    {
+      "name": "personalRoomSlug",
+      "title": "Personal Room Slug",
+      "description": "Your personal meeting room slug (from meet.proton.me)",
+      "type": "textfield",
+      "required": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "join-meeting",
+      "title": "Join Meeting",
+      "description": "Open a Proton Meet link",
+      "mode": "view"
+    },
+    {
+      "name": "personal-room",
+      "title": "My Personal Room",
+      "description": "Open your personal Proton Meet room",
+      "mode": "no-view"
+    }
+  ],
+  "dependencies": {
+    "@proton-raycast/shared": "workspace:*",
+    "@raycast/api": "^1.99.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.0.4",
+    "@types/react": "^19.0.10",
+    "eslint": "^9.28.0",
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "lint": "ray lint"
+  }
+}

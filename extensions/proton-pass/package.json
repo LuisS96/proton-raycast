@@ -1,0 +1,76 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "proton-pass",
+  "title": "Proton Pass",
+  "description": "Search Proton Pass vaults and items via pass-cli",
+  "icon": "extension-icon.png",
+  "author": "luisserrano",
+  "license": "MIT",
+  "categories": ["Productivity", "Security"],
+  "preferences": [
+    {
+      "name": "cliPath",
+      "title": "pass-cli Path",
+      "description": "Path to the pass-cli binary",
+      "type": "textfield",
+      "required": false,
+      "default": "/opt/homebrew/bin/pass-cli",
+      "placeholder": "/opt/homebrew/bin/pass-cli"
+    },
+    {
+      "name": "defaultVault",
+      "title": "Default Vault",
+      "description": "Optional vault name to filter by default",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "clipboardClearSeconds",
+      "title": "Clear Clipboard After (seconds)",
+      "description": "Auto-clear copied passwords after this many seconds (0 to disable)",
+      "type": "textfield",
+      "required": false,
+      "default": "30"
+    }
+  ],
+  "commands": [
+    {
+      "name": "search-items",
+      "title": "Search Pass Items",
+      "description": "Search vaults and copy credentials",
+      "mode": "view"
+    },
+    {
+      "name": "get-totp",
+      "title": "Get TOTP Code",
+      "description": "Get TOTP code for a Pass item",
+      "mode": "view"
+    },
+    {
+      "name": "generate-password",
+      "title": "Generate Password",
+      "description": "Generate a secure password with pass-cli",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@proton-raycast/shared": "workspace:*",
+    "@raycast/api": "^1.99.0",
+    "@raycast/utils": "^1.17.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.0.4",
+    "@types/node": "^22.15.21",
+    "@types/react": "^19.0.10",
+    "eslint": "^9.28.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}

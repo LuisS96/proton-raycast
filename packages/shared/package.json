@@ -1,0 +1,26 @@
+{
+  "name": "@proton-raycast/shared",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./bridge": "./src/bridge/index.ts",
+    "./pass-cli": "./src/pass-cli/index.ts",
+    "./errors": "./src/errors/index.ts",
+    "./deep-links": "./src/deep-links/index.ts",
+    "./ics": "./src/ics/index.ts"
+  },
+  "scripts": {
+    "lint": "tsc --noEmit",
+    "test": "vitest run --config ../../vitest.config.ts"
+  },
+  "dependencies": {
+    "node-ical": "^0.20.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3"
+  }
+}

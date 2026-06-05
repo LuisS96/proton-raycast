@@ -1,0 +1,38 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "proton-drive",
+  "title": "Proton Drive",
+  "description": "Proton Drive integration (Phase 4 — awaiting SDK auth GA)",
+  "icon": "extension-icon.png",
+  "author": "luisserrano",
+  "license": "MIT",
+  "categories": ["Productivity"],
+  "commands": [
+    {
+      "name": "open-drive",
+      "title": "Open Proton Drive",
+      "description": "Open Proton Drive in browser",
+      "mode": "no-view"
+    },
+    {
+      "name": "search-drive",
+      "title": "Search Drive",
+      "description": "Coming soon — Drive SDK auth not GA",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@proton-raycast/shared": "workspace:*",
+    "@raycast/api": "^1.99.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.0.4",
+    "@types/react": "^19.0.10",
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "lint": "ray lint"
+  }
+}
